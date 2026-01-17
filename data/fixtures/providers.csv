@@ -1,0 +1,116 @@
+ods_code,name,is_independent,latitude,longitude
+RJ1,Guy's and St Thomas' NHS Foundation Trust,false,51.4984,-0.1180
+RJ2,Royal Free London NHS Foundation Trust,false,51.5525,-0.1652
+RJ6,Croydon Health Services NHS Trust,false,51.3843,-0.0964
+RJZ,King's College Hospital NHS Foundation Trust,false,51.4678,-0.0915
+RF4,Barking Havering and Redbridge University Hospitals NHS Trust,false,51.5508,0.1632
+RAL,Royal Free London NHS Foundation Trust - Barnet,false,51.6503,-0.2134
+RRV,University College London Hospitals NHS Foundation Trust,false,51.5248,-0.1370
+RAP,North Middlesex University Hospital NHS Trust,false,51.6131,-0.0717
+R1K,London North West University Healthcare NHS Trust,false,51.5325,-0.2802
+RAX,Kingston Hospital NHS Foundation Trust,false,51.4125,-0.2804
+RQM,Chelsea and Westminster Hospital NHS Foundation Trust,false,51.4841,-0.1816
+RYJ,Imperial College Healthcare NHS Trust,false,51.5170,-0.1760
+RM1,Norfolk and Norwich University Hospitals NHS Foundation Trust,false,52.6190,1.2205
+RGT,Cambridge University Hospitals NHS Foundation Trust,false,52.1756,0.1405
+RM3,Northern Care Alliance NHS Foundation Trust,false,53.4872,-2.2339
+R0A,Manchester University NHS Foundation Trust,false,53.4631,-2.2269
+RWE,University Hospitals of Leicester NHS Trust,false,52.6263,-1.1237
+RXQ,Buckinghamshire Healthcare NHS Trust,false,51.7887,-0.8085
+RTG,Derby Teaching Hospitals NHS Foundation Trust,false,52.9096,-1.4431
+RTE,Gloucestershire Hospitals NHS Foundation Trust,false,51.8642,-2.2389
+RP6,Moorfields Eye Hospital NHS Foundation Trust,false,51.5271,-0.0878
+RNJ,Barts Health NHS Trust,false,51.5180,-0.0590
+RQ3,Birmingham Women's and Children's NHS Foundation Trust,false,52.4560,-1.9300
+RKE,Whittington Health NHS Trust,false,51.5660,-0.1380
+RJ7,St George's University Hospitals NHS Foundation Trust,false,51.4270,-0.1740
+RAJ,Southend University Hospital NHS Foundation Trust,false,51.5380,0.7100
+RVR,Epsom and St Helier University Hospitals NHS Trust,false,51.3770,-0.2650
+RAS,The Hillingdon Hospitals NHS Foundation Trust,false,51.5330,-0.4480
+RJ8,Cornwall Partnership NHS Foundation Trust,false,50.2650,-5.0510
+RA2,Royal Surrey NHS Foundation Trust,false,51.2380,-0.6100
+RXC,East Sussex Healthcare NHS Trust,false,50.8580,0.5780
+RYR,Western Sussex Hospitals NHS Foundation Trust,false,50.8170,-0.3720
+RTH,Oxford University Hospitals NHS Foundation Trust,false,51.7640,-1.2200
+RK9,Plymouth Hospitals NHS Trust,false,50.4160,-4.1130
+RA7,University Hospitals Bristol and Weston NHS Foundation Trust,false,51.4590,-2.5970
+RVJ,North Bristol NHS Trust,false,51.4990,-2.5910
+RD1,Royal United Hospitals Bath NHS Foundation Trust,false,51.3940,-2.3940
+RN3,Great Western Hospitals NHS Foundation Trust,false,51.5380,-1.8200
+RWF,Maidstone and Tunbridge Wells NHS Trust,false,51.2700,0.5200
+RPA,Medway NHS Foundation Trust,false,51.3870,0.5470
+RWH,East Kent Hospitals University NHS Foundation Trust,false,51.2760,1.0810
+RWG,West Hertfordshire Teaching Hospitals NHS Trust,false,51.7530,-0.4650
+RWD,United Lincolnshire Hospitals NHS Trust,false,53.2290,-0.5380
+RX1,Nottingham University Hospitals NHS Trust,false,52.9420,-1.1850
+RXN,Lancashire Teaching Hospitals NHS Foundation Trust,false,53.7600,-2.6980
+RTX,University Hospitals of Morecambe Bay NHS Foundation Trust,false,54.0460,-2.8050
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,false,53.3780,-3.0270
+REM,Aintree University Hospital NHS Foundation Trust,false,53.4680,-2.9340
+RQ6,Royal Liverpool and Broadgreen University Hospitals NHS Trust,false,53.4190,-2.9670
+RXH,Brighton and Sussex University Hospitals NHS Trust,false,50.8225,-0.1372
+RXK,Sandwell and West Birmingham Hospitals NHS Trust,false,52.4990,-1.9680
+RXR,East Lancashire Hospitals NHS Trust,false,53.7550,-2.4810
+RXL,Blackpool Teaching Hospitals NHS Foundation Trust,false,53.8175,-3.0370
+RXP,County Durham and Darlington NHS Foundation Trust,false,54.7753,-1.5849
+RXW,Shrewsbury and Telford Hospital NHS Trust,false,52.7082,-2.7540
+RYA,The Royal Wolverhampton NHS Trust,false,52.5870,-2.1230
+RXF,Mid Yorkshire Hospitals NHS Trust,false,53.6833,-1.5060
+RWY,Calderdale and Huddersfield NHS Foundation Trust,false,53.7140,-1.7850
+RWJ,Stockport NHS Foundation Trust,false,53.3910,-2.1570
+RWA,Hull University Teaching Hospitals NHS Trust,false,53.7440,-0.0350
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,false,53.9690,-1.0860
+RCD,Harrogate and District NHS Foundation Trust,false,53.9920,-1.5320
+RTR,South Tees Hospitals NHS Foundation Trust,false,54.5520,-1.2140
+RTD,The Newcastle upon Tyne Hospitals NHS Foundation Trust,false,54.9800,-1.6170
+RTF,Northumbria Healthcare NHS Foundation Trust,false,55.0350,-1.4590
+RNL,North Cumbria Integrated Care NHS Foundation Trust,false,54.8950,-2.9350
+RLN,City Hospitals Sunderland NHS Foundation Trust,false,54.8830,-1.4180
+RR7,Gateshead Health NHS Foundation Trust,false,54.9450,-1.6020
+RXA,South Warwickshire University NHS Foundation Trust,false,52.2820,-1.5340
+RKB,University Hospitals Coventry and Warwickshire NHS Trust,false,52.4210,-1.4400
+RRK,University Hospitals Birmingham NHS Foundation Trust,false,52.4530,-1.9450
+RXW2,Walsall Healthcare NHS Trust,false,52.5930,-1.9850
+RLT,George Eliot Hospital NHS Trust,false,52.5150,-1.4730
+RJC,South Warwickshire NHS Foundation Trust,false,52.2800,-1.5350
+RNA,The Dudley Group NHS Foundation Trust,false,52.5120,-2.0880
+RLQ,Wye Valley NHS Trust,false,52.0560,-2.7160
+RJE,University Hospitals of North Midlands NHS Trust,false,53.0250,-2.1870
+RBK,Walsall Manor Hospital,false,52.5950,-1.9820
+REF,Royal Cornwall Hospitals NHS Trust,false,50.2640,-5.0510
+RH8,Royal Devon University Healthcare NHS Foundation Trust,false,50.7230,-3.5200
+RA9,Torbay and South Devon NHS Foundation Trust,false,50.4620,-3.5070
+RBD,Dorset County Hospital NHS Foundation Trust,false,50.7170,-2.4540
+RDZ,The Royal Bournemouth and Christchurch Hospitals NHS Foundation Trust,false,50.7350,-1.8360
+RN5,Hampshire Hospitals NHS Foundation Trust,false,51.0640,-1.3180
+RHM,University Hospital Southampton NHS Foundation Trust,false,50.9340,-1.4340
+RHU,Portsmouth Hospitals University NHS Trust,false,50.8640,-1.0710
+R1F,Isle of Wight NHS Trust,false,50.7060,-1.2890
+RPC,Queen Victoria Hospital NHS Foundation Trust,false,51.1080,0.0240
+RTP,Surrey and Sussex Healthcare NHS Trust,false,51.2480,-0.1650
+RXX,Frimley Health NHS Foundation Trust,false,51.3170,-0.7520
+RN7,Dartford and Gravesham NHS Trust,false,51.4470,0.2380
+RVV,East and North Hertfordshire NHS Trust,false,51.7980,-0.0780
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,false,53.8030,-1.7680
+RR8,Leeds Teaching Hospitals NHS Trust,false,53.8070,-1.5200
+RCF,Airedale NHS Foundation Trust,false,53.8990,-1.9010
+RXE,Rotherham NHS Foundation Trust,false,53.4210,-1.3550
+RFR,The Rotherham NHS Foundation Trust,false,53.4180,-1.3580
+RHQ,Sheffield Teaching Hospitals NHS Foundation Trust,false,53.3790,-1.4890
+RP5,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,false,53.5230,-1.1290
+RWW,Warrington and Halton Teaching Hospitals NHS Foundation Trust,false,53.3930,-2.5870
+RBN,St Helens and Knowsley Teaching Hospitals NHS Trust,false,53.4430,-2.7530
+REN,The Clatterbridge Cancer Centre NHS Foundation Trust,false,53.3510,-3.0330
+RBS,Alder Hey Children's NHS Foundation Trust,false,53.4200,-2.8990
+RJN,East Cheshire NHS Trust,false,53.2590,-2.1340
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,false,53.1880,-2.5120
+NDA01,Spire Healthcare London,true,51.5200,-0.1500
+NDA02,Nuffield Health Brighton,true,50.8429,-0.1356
+NDA03,BMI The Priory Hospital,true,51.3782,-0.0884
+NDA04,HCA Healthcare UK,true,51.5008,-0.1627
+NDA05,Circle Health Birmingham,true,52.4862,-1.8904
+NDA06,Ramsay Health Care Manchester,true,53.4808,-2.2426
+NDA07,Practice Plus Group London,true,51.5100,-0.1200
+NDA08,Spire Healthcare Manchester,true,53.4600,-2.2300
+NDA09,Nuffield Health Leeds,true,53.8008,-1.5491
+NDA10,BMI The Alexandra Hospital,true,53.3836,-2.3890

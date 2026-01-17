@@ -1,0 +1,153 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// NHS Provider (from RTT data)
+model Provider {
+  id                String              @id @default(cuid())
+  odsCode           String              @unique @map("ods_code")
+  name              String
+  isIndependent     Boolean             @default(false) @map("is_independent")
+  latitude          Float?
+  longitude         Float?
+  createdAt         DateTime            @default(now()) @map("created_at")
+  updatedAt         DateTime            @updatedAt @map("updated_at")
+
+  waits             Wait[]
+  specialtyMappings SpecialtyMapping[]
+  cqcMappings       ProviderCqcMapping[]
+  selfPayPrices     SelfPayPrice[]
+
+  @@map("providers")
+}
+
+// Medical Specialty (Treatment Function Code)
+model Specialty {
+  id          String              @id @default(cuid())
+  tfcCode     String              @unique @map("tfc_code")
+  name        String
+  createdAt   DateTime            @default(now()) @map("created_at")
+  updatedAt   DateTime            @updatedAt @map("updated_at")
+
+  waits       Wait[]
+  mappings    SpecialtyMapping[]
+  selfPayPrices SelfPayPrice[]
+
+  @@map("specialties")
+}
+
+// Maps which providers offer which specialties
+model SpecialtyMapping {
+  id          String    @id @default(cuid())
+  providerId  String    @map("provider_id")
+  specialtyId String    @map("specialty_id")
+  createdAt   DateTime  @default(now()) @map("created_at")
+
+  provider    Provider  @relation(fields: [providerId], references: [id], onDelete: Cascade)
+  specialty   Specialty @relation(fields: [specialtyId], references: [id], onDelete: Cascade)
+
+  @@unique([providerId, specialtyId])
+  @@map("specialty_mappings")
+}
+
+// Wait time data (RTT data)
+model Wait {
+  id                String    @id @default(cuid())
+  providerId        String    @map("provider_id")
+  specialtyId       String    @map("specialty_id")
+  periodEnd         DateTime  @map("period_end")
+  totalPathways     Int       @map("total_pathways")
+  within18Weeks     Int       @map("within_18_weeks")
+  pctWithin18w      Float     @map("pct_within_18w")
+  median52wPathways Int?      @map("median_52w_pathways")
+  createdAt         DateTime  @default(now()) @map("created_at")
+
+  provider          Provider  @relation(fields: [providerId], references: [id], onDelete: Cascade)
+  specialty         Specialty @relation(fields: [specialtyId], references: [id], onDelete: Cascade)
+
+  @@unique([providerId, specialtyId, periodEnd])
+  @@index([specialtyId])
+  @@index([pctWithin18w])
+  @@map("waits")
+}
+
+// CQC Provider data
+model CqcProvider {
+  id                  String              @id @default(cuid())
+  locationId          String              @unique @map("location_id")
+  name                String
+  overallRating       String?             @map("overall_rating")
+  ratingScore         Int                 @default(0) @map("rating_score")
+  inspectionDate      DateTime?           @map("inspection_date")
+  createdAt           DateTime            @default(now()) @map("created_at")
+  updatedAt           DateTime            @updatedAt @map("updated_at")
+
+  providerMappings    ProviderCqcMapping[]
+
+  @@map("cqc_providers")
+}
+
+// Maps NHS providers to CQC locations
+model ProviderCqcMapping {
+  id            String      @id @default(cuid())
+  providerId    String      @map("provider_id")
+  cqcProviderId String      @map("cqc_provider_id")
+  createdAt     DateTime    @default(now()) @map("created_at")
+
+  provider      Provider    @relation(fields: [providerId], references: [id], onDelete: Cascade)
+  cqcProvider   CqcProvider @relation(fields: [cqcProviderId], references: [id], onDelete: Cascade)
+
+  @@unique([providerId, cqcProviderId])
+  @@map("provider_cqc_mappings")
+}
+
+// Self-pay prices for independent providers
+model SelfPayPrice {
+  id            String    @id @default(cuid())
+  providerId    String    @map("provider_id")
+  specialtyId   String    @map("specialty_id")
+  procedureName String    @map("procedure_name")
+  minGbp        Int       @map("min_gbp")
+  maxGbp        Int       @map("max_gbp")
+  createdAt     DateTime  @default(now()) @map("created_at")
+  updatedAt     DateTime  @updatedAt @map("updated_at")
+
+  provider      Provider  @relation(fields: [providerId], references: [id], onDelete: Cascade)
+  specialty     Specialty @relation(fields: [specialtyId], references: [id], onDelete: Cascade)
+
+  @@index([providerId, specialtyId])
+  @@map("self_pay_prices")
+}
+
+// Postcode geocoding data
+model PostcodeGeo {
+  id        String   @id @default(cuid())
+  postcode  String   @unique
+  latitude  Float
+  longitude Float
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@map("postcode_geos")
+}
+
+// Tracks data ingestion runs
+model IngestionRun {
+  id          String   @id @default(cuid())
+  dataSource  String   @map("data_source")
+  periodEnd   DateTime? @map("period_end")
+  recordCount Int      @map("record_count")
+  status      String
+  error       String?
+  startedAt   DateTime @default(now()) @map("started_at")
+  completedAt DateTime? @map("completed_at")
+
+  @@map("ingestion_runs")
+}

@@ -1,0 +1,116 @@
+ods_code,location_id,name,overall_rating,rating_score,inspection_date
+RJ1,1-123456789,Guy's Hospital,Good,3,2023-06-15
+RJ2,1-234567890,Royal Free Hospital,Good,3,2023-08-20
+RJ6,1-345678901,Croydon University Hospital,Requires Improvement,2,2023-04-10
+RJZ,1-456789012,King's College Hospital,Good,3,2023-09-25
+RF4,1-567890123,Queen's Hospital Romford,Good,3,2023-07-30
+RAL,1-678901234,Barnet Hospital,Good,3,2023-05-15
+RRV,1-789012345,University College Hospital,Outstanding,4,2023-10-20
+RAP,1-890123456,North Middlesex Hospital,Requires Improvement,2,2023-03-08
+R1K,1-901234567,Northwick Park Hospital,Good,3,2023-11-12
+RAX,1-012345678,Kingston Hospital,Good,3,2023-06-28
+RQM,1-112233445,Chelsea and Westminster Hospital,Outstanding,4,2023-08-05
+RYJ,1-223344556,St Mary's Hospital,Outstanding,4,2023-09-18
+RM1,1-334455667,Norfolk and Norwich Hospital,Good,3,2023-07-22
+RGT,1-445566778,Addenbrooke's Hospital,Outstanding,4,2023-10-30
+RM3,1-556677889,Salford Royal Hospital,Good,3,2023-04-25
+R0A,1-667788990,Manchester Royal Infirmary,Good,3,2023-08-15
+RWE,1-778899001,Leicester Royal Infirmary,Good,3,2023-05-20
+RXQ,1-889900112,Stoke Mandeville Hospital,Good,3,2023-06-10
+RTG,1-990011223,Royal Derby Hospital,Good,3,2023-07-05
+RTE,1-001122334,Gloucestershire Royal Hospital,Good,3,2023-09-12
+NDA01,1-111223344,Spire London Hospital,Outstanding,4,2023-11-08
+NDA02,1-222334455,Nuffield Health Brighton,Good,3,2023-10-15
+NDA03,1-333445566,BMI The Priory Hospital,Good,3,2023-08-28
+NDA04,1-444556677,HCA The Lister Hospital,Outstanding,4,2023-09-02
+NDA05,1-555667788,Circle Health Birmingham,Good,3,2023-07-18
+NDA06,1-666778899,Ramsay Oaklands Hospital,Good,3,2023-06-22
+NDA07,1-777889900,Practice Plus London,Good,3,2023-05-30
+NDA08,1-888990011,Spire Manchester Hospital,Good,3,2023-08-12
+NDA09,1-999001122,Nuffield Health Leeds,Good,3,2023-10-05
+NDA10,1-000112233,BMI The Alexandra Hospital,Good,3,2023-09-28
+RP6,1-111234567,Moorfields Eye Hospital,Outstanding,4,2023-10-15
+RNJ,1-222345678,The Royal London Hospital,Good,3,2023-08-22
+RQ3,1-333456789,Birmingham Children's Hospital,Outstanding,4,2023-09-10
+RKE,1-444567890,Whittington Hospital,Good,3,2023-07-25
+RJ7,1-555678901,St George's Hospital,Good,3,2023-06-30
+RAJ,1-666789012,Southend Hospital,Good,3,2023-05-18
+RVR,1-777890123,Epsom Hospital,Good,3,2023-08-05
+RAS,1-888901234,Hillingdon Hospital,Requires Improvement,2,2023-04-12
+RJ8,1-999012345,Royal Cornwall Hospital,Good,3,2023-07-20
+RA2,1-000123456,Royal Surrey County Hospital,Good,3,2023-09-08
+RXC,1-111234568,Conquest Hospital,Good,3,2023-06-22
+RYR,1-222345679,St Richard's Hospital,Good,3,2023-08-15
+RTH,1-333456780,John Radcliffe Hospital,Outstanding,4,2023-10-28
+RK9,1-444567891,Derriford Hospital,Good,3,2023-07-12
+RA7,1-555678902,Bristol Royal Infirmary,Outstanding,4,2023-09-25
+RVJ,1-666789013,Southmead Hospital,Good,3,2023-08-30
+RD1,1-777890124,Royal United Hospital Bath,Good,3,2023-06-18
+RN3,1-888901235,Great Western Hospital,Good,3,2023-05-25
+RWF,1-999012346,Maidstone Hospital,Good,3,2023-07-08
+RPA,1-000123457,Medway Maritime Hospital,Requires Improvement,2,2023-04-28
+RWH,1-111234569,William Harvey Hospital,Good,3,2023-06-15
+RWG,1-222345670,Watford General Hospital,Good,3,2023-08-12
+RWD,1-333456781,Lincoln County Hospital,Requires Improvement,2,2023-05-10
+RX1,1-444567892,Queen's Medical Centre,Good,3,2023-09-18
+RXN,1-555678903,Royal Preston Hospital,Good,3,2023-07-28
+RTX,1-666789014,Royal Lancaster Infirmary,Good,3,2023-08-08
+RBL,1-777890125,Arrowe Park Hospital,Good,3,2023-06-25
+REM,1-888901236,Aintree University Hospital,Good,3,2023-07-15
+RQ6,1-999012347,Royal Liverpool University Hospital,Outstanding,4,2023-10-05
+RXH,1-100234567,Royal Sussex County Hospital,Good,3,2023-08-15
+RXK,1-101234568,Sandwell General Hospital,Requires Improvement,2,2023-05-20
+RXR,1-102234569,Royal Blackburn Hospital,Good,3,2023-07-12
+RXL,1-103234570,Blackpool Victoria Hospital,Good,3,2023-06-28
+RXP,1-104234571,Darlington Memorial Hospital,Good,3,2023-08-05
+RXW,1-105234572,Royal Shrewsbury Hospital,Requires Improvement,2,2023-04-18
+RYA,1-106234573,New Cross Hospital Wolverhampton,Good,3,2023-07-25
+RXF,1-107234574,Pinderfields Hospital,Good,3,2023-06-15
+RWY,1-108234575,Calderdale Royal Hospital,Good,3,2023-08-22
+RWJ,1-109234576,Stepping Hill Hospital,Good,3,2023-09-10
+RWA,1-110234577,Hull Royal Infirmary,Good,3,2023-07-08
+RCB,1-111234578,York Hospital,Good,3,2023-08-28
+RCD,1-112234579,Harrogate District Hospital,Outstanding,4,2023-10-12
+RTR,1-113234580,James Cook University Hospital,Good,3,2023-07-20
+RTD,1-114234581,Royal Victoria Infirmary,Outstanding,4,2023-10-25
+RTF,1-115234582,North Tyneside General Hospital,Outstanding,4,2023-09-30
+RNL,1-116234583,Cumberland Infirmary,Requires Improvement,2,2023-05-15
+RLN,1-117234584,Sunderland Royal Hospital,Good,3,2023-08-12
+RR7,1-118234585,Queen Elizabeth Hospital Gateshead,Good,3,2023-07-28
+RXA,1-119234586,Warwick Hospital,Good,3,2023-06-22
+RKB,1-120234587,University Hospital Coventry,Good,3,2023-08-18
+RRK,1-121234588,Queen Elizabeth Hospital Birmingham,Outstanding,4,2023-10-08
+RXW2,1-122234589,Walsall Manor Hospital,Requires Improvement,2,2023-05-28
+RLT,1-123234590,George Eliot Hospital,Good,3,2023-07-15
+RJC,1-124234591,Warwick Hospital South,Good,3,2023-08-05
+RNA,1-125234592,Russells Hall Hospital,Good,3,2023-06-30
+RLQ,1-126234593,Hereford County Hospital,Good,3,2023-07-22
+RJE,1-127234594,Royal Stoke University Hospital,Good,3,2023-08-25
+RBK,1-128234595,Walsall Manor,Requires Improvement,2,2023-05-10
+REF,1-129234596,Royal Cornwall Hospital Truro,Good,3,2023-07-18
+RH8,1-130234597,Royal Devon and Exeter Hospital,Good,3,2023-08-30
+RA9,1-131234598,Torbay Hospital,Good,3,2023-07-25
+RBD,1-132234599,Dorset County Hospital,Good,3,2023-06-20
+RDZ,1-133234600,Royal Bournemouth Hospital,Good,3,2023-08-08
+RN5,1-134234601,Basingstoke and North Hampshire Hospital,Good,3,2023-07-12
+RHM,1-135234602,Southampton General Hospital,Outstanding,4,2023-10-18
+RHU,1-136234603,Queen Alexandra Hospital Portsmouth,Good,3,2023-08-22
+R1F,1-137234604,St Mary's Hospital Isle of Wight,Good,3,2023-06-28
+RPC,1-138234605,Queen Victoria Hospital East Grinstead,Outstanding,4,2023-09-25
+RTP,1-139234606,East Surrey Hospital,Good,3,2023-07-30
+RXX,1-140234607,Frimley Park Hospital,Good,3,2023-08-15
+RN7,1-141234608,Darent Valley Hospital,Good,3,2023-07-05
+RVV,1-142234609,Lister Hospital Stevenage,Good,3,2023-08-20
+RAE,1-143234610,Bradford Royal Infirmary,Good,3,2023-07-15
+RR8,1-144234611,Leeds General Infirmary,Good,3,2023-08-28
+RCF,1-145234612,Airedale General Hospital,Good,3,2023-06-25
+RXE,1-146234613,Rotherham General Hospital,Good,3,2023-07-20
+RFR,1-147234614,Rotherham Hospital,Good,3,2023-07-22
+RHQ,1-148234615,Royal Hallamshire Hospital,Outstanding,4,2023-10-15
+RP5,1-149234616,Doncaster Royal Infirmary,Good,3,2023-08-10
+RWW,1-150234617,Warrington Hospital,Good,3,2023-07-28
+RBN,1-151234618,Whiston Hospital,Good,3,2023-08-05
+REN,1-152234619,Clatterbridge Cancer Centre,Outstanding,4,2023-09-28
+RBS,1-153234620,Alder Hey Children's Hospital,Outstanding,4,2023-10-20
+RJN,1-154234621,Macclesfield District General Hospital,Good,3,2023-07-12
+RBT,1-155234622,Leighton Hospital,Good,3,2023-08-18

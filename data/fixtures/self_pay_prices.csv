@@ -1,0 +1,301 @@
+ods_code,tfc_code,procedure_name,min_gbp,max_gbp
+NDA01,100,General Surgery Consultation,156,300
+NDA01,100,General Surgery Procedure,2400,6000
+NDA01,101,Urology Consultation,180,336
+NDA01,101,Urology Procedure,3000,7200
+NDA01,110,Trauma and Orthopaedics Consultation,192,360
+NDA01,110,Trauma and Orthopaedics Procedure,9600,24000
+NDA01,120,ENT Consultation,168,312
+NDA01,120,ENT Procedure,2400,6000
+NDA01,130,Ophthalmology Consultation,156,264
+NDA01,130,Ophthalmology Procedure,2640,4800
+NDA01,140,Oral Surgery Consultation,144,240
+NDA01,140,Oral Surgery Procedure,1800,4800
+NDA01,150,Neurosurgery Consultation,300,540
+NDA01,150,Neurosurgery Procedure,18000,48000
+NDA01,160,Plastic Surgery Consultation,216,420
+NDA01,160,Plastic Surgery Procedure,3600,14400
+NDA01,170,Cardiothoracic Surgery Consultation,300,480
+NDA01,170,Cardiothoracic Surgery Procedure,24000,60000
+NDA01,300,General Internal Medicine Consultation,156,300
+NDA01,300,General Internal Medicine Procedure,600,2400
+NDA01,301,Gastroenterology Consultation,180,336
+NDA01,301,Gastroenterology Procedure,1800,4800
+NDA01,320,Cardiology Consultation,192,384
+NDA01,320,Cardiology Procedure,3600,9600
+NDA01,330,Dermatology Consultation,156,264
+NDA01,330,Dermatology Procedure,600,3000
+NDA01,340,Respiratory Medicine Consultation,168,312
+NDA01,340,Respiratory Medicine Procedure,960,3600
+NDA01,410,Rheumatology Consultation,180,336
+NDA01,410,Rheumatology Procedure,720,3000
+NDA02,100,General Surgery Consultation,124,238
+NDA02,100,General Surgery Procedure,1900,4750
+NDA02,101,Urology Consultation,143,266
+NDA02,101,Urology Procedure,2375,5700
+NDA02,110,Trauma and Orthopaedics Consultation,152,285
+NDA02,110,Trauma and Orthopaedics Procedure,7600,19000
+NDA02,120,ENT Consultation,133,247
+NDA02,120,ENT Procedure,1900,4750
+NDA02,130,Ophthalmology Consultation,124,209
+NDA02,130,Ophthalmology Procedure,2090,3800
+NDA02,140,Oral Surgery Consultation,114,190
+NDA02,140,Oral Surgery Procedure,1425,3800
+NDA02,150,Neurosurgery Consultation,238,428
+NDA02,150,Neurosurgery Procedure,14250,38000
+NDA02,160,Plastic Surgery Consultation,171,333
+NDA02,160,Plastic Surgery Procedure,2850,11400
+NDA02,170,Cardiothoracic Surgery Consultation,238,380
+NDA02,170,Cardiothoracic Surgery Procedure,19000,47500
+NDA02,300,General Internal Medicine Consultation,124,238
+NDA02,300,General Internal Medicine Procedure,475,1900
+NDA02,301,Gastroenterology Consultation,143,266
+NDA02,301,Gastroenterology Procedure,1425,3800
+NDA02,320,Cardiology Consultation,152,304
+NDA02,320,Cardiology Procedure,2850,7600
+NDA02,330,Dermatology Consultation,124,209
+NDA02,330,Dermatology Procedure,475,2375
+NDA02,340,Respiratory Medicine Consultation,133,247
+NDA02,340,Respiratory Medicine Procedure,760,2850
+NDA02,410,Rheumatology Consultation,143,266
+NDA02,410,Rheumatology Procedure,570,2375
+NDA03,100,General Surgery Consultation,130,250
+NDA03,100,General Surgery Procedure,2000,5000
+NDA03,101,Urology Consultation,150,280
+NDA03,101,Urology Procedure,2500,6000
+NDA03,110,Trauma and Orthopaedics Consultation,160,300
+NDA03,110,Trauma and Orthopaedics Procedure,8000,20000
+NDA03,120,ENT Consultation,140,260
+NDA03,120,ENT Procedure,2000,5000
+NDA03,130,Ophthalmology Consultation,130,220
+NDA03,130,Ophthalmology Procedure,2200,4000
+NDA03,140,Oral Surgery Consultation,120,200
+NDA03,140,Oral Surgery Procedure,1500,4000
+NDA03,150,Neurosurgery Consultation,250,450
+NDA03,150,Neurosurgery Procedure,15000,40000
+NDA03,160,Plastic Surgery Consultation,180,350
+NDA03,160,Plastic Surgery Procedure,3000,12000
+NDA03,170,Cardiothoracic Surgery Consultation,250,400
+NDA03,170,Cardiothoracic Surgery Procedure,20000,50000
+NDA03,300,General Internal Medicine Consultation,130,250
+NDA03,300,General Internal Medicine Procedure,500,2000
+NDA03,301,Gastroenterology Consultation,150,280
+NDA03,301,Gastroenterology Procedure,1500,4000
+NDA03,320,Cardiology Consultation,160,320
+NDA03,320,Cardiology Procedure,3000,8000
+NDA03,330,Dermatology Consultation,130,220
+NDA03,330,Dermatology Procedure,500,2500
+NDA03,340,Respiratory Medicine Consultation,140,260
+NDA03,340,Respiratory Medicine Procedure,800,3000
+NDA03,410,Rheumatology Consultation,150,280
+NDA03,410,Rheumatology Procedure,600,2500
+NDA04,100,General Surgery Consultation,182,350
+NDA04,100,General Surgery Procedure,2800,7000
+NDA04,101,Urology Consultation,210,392
+NDA04,101,Urology Procedure,3500,8400
+NDA04,110,Trauma and Orthopaedics Consultation,224,420
+NDA04,110,Trauma and Orthopaedics Procedure,11200,28000
+NDA04,120,ENT Consultation,196,364
+NDA04,120,ENT Procedure,2800,7000
+NDA04,130,Ophthalmology Consultation,182,308
+NDA04,130,Ophthalmology Procedure,3080,5600
+NDA04,140,Oral Surgery Consultation,168,280
+NDA04,140,Oral Surgery Procedure,2100,5600
+NDA04,150,Neurosurgery Consultation,350,630
+NDA04,150,Neurosurgery Procedure,21000,56000
+NDA04,160,Plastic Surgery Consultation,252,490
+NDA04,160,Plastic Surgery Procedure,4200,16800
+NDA04,170,Cardiothoracic Surgery Consultation,350,560
+NDA04,170,Cardiothoracic Surgery Procedure,28000,70000
+NDA04,300,General Internal Medicine Consultation,182,350
+NDA04,300,General Internal Medicine Procedure,700,2800
+NDA04,301,Gastroenterology Consultation,210,392
+NDA04,301,Gastroenterology Procedure,2100,5600
+NDA04,320,Cardiology Consultation,224,448
+NDA04,320,Cardiology Procedure,4200,11200
+NDA04,330,Dermatology Consultation,182,308
+NDA04,330,Dermatology Procedure,700,3500
+NDA04,340,Respiratory Medicine Consultation,196,364
+NDA04,340,Respiratory Medicine Procedure,1120,4200
+NDA04,410,Rheumatology Consultation,210,392
+NDA04,410,Rheumatology Procedure,840,3500
+NDA05,100,General Surgery Consultation,117,225
+NDA05,100,General Surgery Procedure,1800,4500
+NDA05,101,Urology Consultation,135,252
+NDA05,101,Urology Procedure,2250,5400
+NDA05,110,Trauma and Orthopaedics Consultation,144,270
+NDA05,110,Trauma and Orthopaedics Procedure,7200,18000
+NDA05,120,ENT Consultation,126,234
+NDA05,120,ENT Procedure,1800,4500
+NDA05,130,Ophthalmology Consultation,117,198
+NDA05,130,Ophthalmology Procedure,1980,3600
+NDA05,140,Oral Surgery Consultation,108,180
+NDA05,140,Oral Surgery Procedure,1350,3600
+NDA05,150,Neurosurgery Consultation,225,405
+NDA05,150,Neurosurgery Procedure,13500,36000
+NDA05,160,Plastic Surgery Consultation,162,315
+NDA05,160,Plastic Surgery Procedure,2700,10800
+NDA05,170,Cardiothoracic Surgery Consultation,225,360
+NDA05,170,Cardiothoracic Surgery Procedure,18000,45000
+NDA05,300,General Internal Medicine Consultation,117,225
+NDA05,300,General Internal Medicine Procedure,450,1800
+NDA05,301,Gastroenterology Consultation,135,252
+NDA05,301,Gastroenterology Procedure,1350,3600
+NDA05,320,Cardiology Consultation,144,288
+NDA05,320,Cardiology Procedure,2700,7200
+NDA05,330,Dermatology Consultation,117,198
+NDA05,330,Dermatology Procedure,450,2250
+NDA05,340,Respiratory Medicine Consultation,126,234
+NDA05,340,Respiratory Medicine Procedure,720,2700
+NDA05,410,Rheumatology Consultation,135,252
+NDA05,410,Rheumatology Procedure,540,2250
+NDA06,100,General Surgery Consultation,114,220
+NDA06,100,General Surgery Procedure,1760,4400
+NDA06,101,Urology Consultation,132,246
+NDA06,101,Urology Procedure,2200,5280
+NDA06,110,Trauma and Orthopaedics Consultation,141,264
+NDA06,110,Trauma and Orthopaedics Procedure,7040,17600
+NDA06,120,ENT Consultation,123,229
+NDA06,120,ENT Procedure,1760,4400
+NDA06,130,Ophthalmology Consultation,114,194
+NDA06,130,Ophthalmology Procedure,1936,3520
+NDA06,140,Oral Surgery Consultation,106,176
+NDA06,140,Oral Surgery Procedure,1320,3520
+NDA06,150,Neurosurgery Consultation,220,396
+NDA06,150,Neurosurgery Procedure,13200,35200
+NDA06,160,Plastic Surgery Consultation,158,308
+NDA06,160,Plastic Surgery Procedure,2640,10560
+NDA06,170,Cardiothoracic Surgery Consultation,220,352
+NDA06,170,Cardiothoracic Surgery Procedure,17600,44000
+NDA06,300,General Internal Medicine Consultation,114,220
+NDA06,300,General Internal Medicine Procedure,440,1760
+NDA06,301,Gastroenterology Consultation,132,246
+NDA06,301,Gastroenterology Procedure,1320,3520
+NDA06,320,Cardiology Consultation,141,282
+NDA06,320,Cardiology Procedure,2640,7040
+NDA06,330,Dermatology Consultation,114,194
+NDA06,330,Dermatology Procedure,440,2200
+NDA06,340,Respiratory Medicine Consultation,123,229
+NDA06,340,Respiratory Medicine Procedure,704,2640
+NDA06,410,Rheumatology Consultation,132,246
+NDA06,410,Rheumatology Procedure,528,2200
+NDA07,100,General Surgery Consultation,130,250
+NDA07,100,General Surgery Procedure,2000,5000
+NDA07,101,Urology Consultation,150,280
+NDA07,101,Urology Procedure,2500,6000
+NDA07,110,Trauma and Orthopaedics Consultation,160,300
+NDA07,110,Trauma and Orthopaedics Procedure,8000,20000
+NDA07,120,ENT Consultation,140,260
+NDA07,120,ENT Procedure,2000,5000
+NDA07,130,Ophthalmology Consultation,130,220
+NDA07,130,Ophthalmology Procedure,2200,4000
+NDA07,140,Oral Surgery Consultation,120,200
+NDA07,140,Oral Surgery Procedure,1500,4000
+NDA07,150,Neurosurgery Consultation,250,450
+NDA07,150,Neurosurgery Procedure,15000,40000
+NDA07,160,Plastic Surgery Consultation,180,350
+NDA07,160,Plastic Surgery Procedure,3000,12000
+NDA07,170,Cardiothoracic Surgery Consultation,250,400
+NDA07,170,Cardiothoracic Surgery Procedure,20000,50000
+NDA07,300,General Internal Medicine Consultation,130,250
+NDA07,300,General Internal Medicine Procedure,500,2000
+NDA07,301,Gastroenterology Consultation,150,280
+NDA07,301,Gastroenterology Procedure,1500,4000
+NDA07,320,Cardiology Consultation,160,320
+NDA07,320,Cardiology Procedure,3000,8000
+NDA07,330,Dermatology Consultation,130,220
+NDA07,330,Dermatology Procedure,500,2500
+NDA07,340,Respiratory Medicine Consultation,140,260
+NDA07,340,Respiratory Medicine Procedure,800,3000
+NDA07,410,Rheumatology Consultation,150,280
+NDA07,410,Rheumatology Procedure,600,2500
+NDA08,100,General Surgery Consultation,120,230
+NDA08,100,General Surgery Procedure,1840,4600
+NDA08,101,Urology Consultation,138,258
+NDA08,101,Urology Procedure,2300,5520
+NDA08,110,Trauma and Orthopaedics Consultation,147,276
+NDA08,110,Trauma and Orthopaedics Procedure,7360,18400
+NDA08,120,ENT Consultation,129,239
+NDA08,120,ENT Procedure,1840,4600
+NDA08,130,Ophthalmology Consultation,120,202
+NDA08,130,Ophthalmology Procedure,2024,3680
+NDA08,140,Oral Surgery Consultation,110,184
+NDA08,140,Oral Surgery Procedure,1380,3680
+NDA08,150,Neurosurgery Consultation,230,414
+NDA08,150,Neurosurgery Procedure,13800,36800
+NDA08,160,Plastic Surgery Consultation,166,322
+NDA08,160,Plastic Surgery Procedure,2760,11040
+NDA08,170,Cardiothoracic Surgery Consultation,230,368
+NDA08,170,Cardiothoracic Surgery Procedure,18400,46000
+NDA08,300,General Internal Medicine Consultation,120,230
+NDA08,300,General Internal Medicine Procedure,460,1840
+NDA08,301,Gastroenterology Consultation,138,258
+NDA08,301,Gastroenterology Procedure,1380,3680
+NDA08,320,Cardiology Consultation,147,294
+NDA08,320,Cardiology Procedure,2760,7360
+NDA08,330,Dermatology Consultation,120,202
+NDA08,330,Dermatology Procedure,460,2300
+NDA08,340,Respiratory Medicine Consultation,129,239
+NDA08,340,Respiratory Medicine Procedure,736,2760
+NDA08,410,Rheumatology Consultation,138,258
+NDA08,410,Rheumatology Procedure,552,2300
+NDA09,100,General Surgery Consultation,117,225
+NDA09,100,General Surgery Procedure,1800,4500
+NDA09,101,Urology Consultation,135,252
+NDA09,101,Urology Procedure,2250,5400
+NDA09,110,Trauma and Orthopaedics Consultation,144,270
+NDA09,110,Trauma and Orthopaedics Procedure,7200,18000
+NDA09,120,ENT Consultation,126,234
+NDA09,120,ENT Procedure,1800,4500
+NDA09,130,Ophthalmology Consultation,117,198
+NDA09,130,Ophthalmology Procedure,1980,3600
+NDA09,140,Oral Surgery Consultation,108,180
+NDA09,140,Oral Surgery Procedure,1350,3600
+NDA09,150,Neurosurgery Consultation,225,405
+NDA09,150,Neurosurgery Procedure,13500,36000
+NDA09,160,Plastic Surgery Consultation,162,315
+NDA09,160,Plastic Surgery Procedure,2700,10800
+NDA09,170,Cardiothoracic Surgery Consultation,225,360
+NDA09,170,Cardiothoracic Surgery Procedure,18000,45000
+NDA09,300,General Internal Medicine Consultation,117,225
+NDA09,300,General Internal Medicine Procedure,450,1800
+NDA09,301,Gastroenterology Consultation,135,252
+NDA09,301,Gastroenterology Procedure,1350,3600
+NDA09,320,Cardiology Consultation,144,288
+NDA09,320,Cardiology Procedure,2700,7200
+NDA09,330,Dermatology Consultation,117,198
+NDA09,330,Dermatology Procedure,450,2250
+NDA09,340,Respiratory Medicine Consultation,126,234
+NDA09,340,Respiratory Medicine Procedure,720,2700
+NDA09,410,Rheumatology Consultation,135,252
+NDA09,410,Rheumatology Procedure,540,2250
+NDA10,100,General Surgery Consultation,114,220
+NDA10,100,General Surgery Procedure,1760,4400
+NDA10,101,Urology Consultation,132,246
+NDA10,101,Urology Procedure,2200,5280
+NDA10,110,Trauma and Orthopaedics Consultation,141,264
+NDA10,110,Trauma and Orthopaedics Procedure,7040,17600
+NDA10,120,ENT Consultation,123,229
+NDA10,120,ENT Procedure,1760,4400
+NDA10,130,Ophthalmology Consultation,114,194
+NDA10,130,Ophthalmology Procedure,1936,3520
+NDA10,140,Oral Surgery Consultation,106,176
+NDA10,140,Oral Surgery Procedure,1320,3520
+NDA10,150,Neurosurgery Consultation,220,396
+NDA10,150,Neurosurgery Procedure,13200,35200
+NDA10,160,Plastic Surgery Consultation,158,308
+NDA10,160,Plastic Surgery Procedure,2640,10560
+NDA10,170,Cardiothoracic Surgery Consultation,220,352
+NDA10,170,Cardiothoracic Surgery Procedure,17600,44000
+NDA10,300,General Internal Medicine Consultation,114,220
+NDA10,300,General Internal Medicine Procedure,440,1760
+NDA10,301,Gastroenterology Consultation,132,246
+NDA10,301,Gastroenterology Procedure,1320,3520
+NDA10,320,Cardiology Consultation,141,282
+NDA10,320,Cardiology Procedure,2640,7040
+NDA10,330,Dermatology Consultation,114,194
+NDA10,330,Dermatology Procedure,440,2200
+NDA10,340,Respiratory Medicine Consultation,123,229
+NDA10,340,Respiratory Medicine Procedure,704,2640
+NDA10,410,Rheumatology Consultation,132,246
+NDA10,410,Rheumatology Procedure,528,2200
